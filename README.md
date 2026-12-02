@@ -9,9 +9,10 @@ A portable, version-controlled knowledge base for continuing work across ChatGPT
 When this phrase is used, the assistant should:
 1. Read `MASTER_CONTEXT.md` first.
 2. Read `CURRENT_STATE.md` for the latest verified project status.
-3. Read the relevant project notes under `projects/`.
-4. Read `decisions/CHANGELOG.md` for durable decisions.
-5. Continue from verified facts; do not claim work was completed unless GitHub or another tool confirms it.
+3. Read `USER_WORKING_STYLE.md` for stable collaboration preferences.
+4. Read the relevant project notes under `projects/`.
+5. Read `decisions/CHANGELOG.md` for durable decisions.
+6. Continue from verified facts; do not claim work was completed unless GitHub or another tool confirms it.
 
 ## Update protocol
 
@@ -24,6 +25,7 @@ After a meaningful work session:
 ## Repository layout
 
 - `MASTER_CONTEXT.md` — operating principles and high-level context.
+- `USER_WORKING_STYLE.md` — stable communication and collaboration preferences.
 - `GOALS_2027_2028.md` — long-term goals and planning assumptions.
 - `AI_DEVELOPER.md` — desired autonomous development workflow.
 - `CURRENT_STATE.md` — latest verified state and next actions.
