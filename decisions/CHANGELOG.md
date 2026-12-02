@@ -2,6 +2,10 @@
 
 Durable decisions only. Add newest entries at the top.
 
+## 2026-12-02 — First curated memory enrichment
+**Status:** Completed and read-back verified  
+Retrieved durable context from prior conversations and updated `MASTER_CONTEXT.md`, `AI_DEVELOPER.md`, `CURRENT_STATE.md`, `projects/PANACEA_LEADS.md`, and `projects/PANACEA_SKIN.md`. Added `USER_WORKING_STYLE.md` for stable collaboration preferences. This is a selective summary, not a full transcript archive. Historical implementation details remain labelled as historical or requiring verification.
+
 ## 2026-12-02 — Establish Panacea Memory repository
 **Status:** Confirmed  
 Create a dedicated GitHub repository as a portable source of project and collaboration context, so a new chat or model can recover the working state by reading it.
