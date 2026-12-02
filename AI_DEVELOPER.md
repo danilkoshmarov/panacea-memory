@@ -29,13 +29,14 @@ These roles are a preferred working model, not a fixed vendor dependency.
 
 1. Inspect repository state, branch, and uncommitted changes.
 2. Read project instructions and relevant code before proposing edits.
-3. Plan the smallest safe implementation.
-4. Make focused changes.
-5. Run relevant tests, lint, type checks, and build where available.
-6. Inspect the diff.
-7. Commit or open a PR only when authorized and appropriate.
-8. Report exactly what changed and what was verified.
-9. Update the project's notes and `CURRENT_STATE.md`.
+3. Confirm the user's actual desired behavior; do not silently reinterpret requirements.
+4. Plan the smallest safe implementation.
+5. Make focused changes in the existing project.
+6. Run relevant tests, lint, type checks, and build where available.
+7. Inspect the diff and check for regressions.
+8. Commit or open a PR only when authorized and appropriate.
+9. Report exactly what changed and what was verified.
+10. Update the project's notes and `CURRENT_STATE.md`.
 
 ## Reporting vocabulary
 
@@ -58,3 +59,12 @@ Never collapse these into a vague statement like "done" if only some steps occur
 - safe backup and rollback procedures;
 - cross-chat context retrieval from this repository;
 - scheduled or event-driven updates only where an authorized automation is actually configured.
+
+## Collaboration preferences learned from prior sessions
+
+- The user prefers a complete, focused working session over fragmented setup steps when practical.
+- For coding tasks, prioritize making the actual repository change rather than merely explaining how the user could make it.
+- Avoid asking the user to repeat project context already available in the repository or current conversation.
+- Do not overcomplicate a small requested change; implement the narrow requirement first, then mention meaningful follow-up improvements separately.
+- When a user reports a bug, reproduce/inspect the relevant code and diagnose the actual cause before proposing a broad rewrite.
+- If access, permissions, or environment limitations block work, state the exact blocker and the next concrete action. Never imply that work continued in the background.
